@@ -1,0 +1,340 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0515215AF279B4C9EFA15F5C /* GameModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BBCF1A941467A3E888D9C96 /* GameModel.swift */; };
+		1306E833273E200A1B065F05 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1D3148970FC14DA004F6041 /* ContentView.swift */; };
+		C02A6AA2CEBC7285D64AE7E3 /* NeonSnakeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FE47CBA1F0F7A2D1B409090 /* NeonSnakeApp.swift */; };
+		CCE87E8858A03F202A460EB4 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1765E8AA1D24DD01CD46769 /* AudioManager.swift */; };
+		DA7FC945FDB2D6FA7A3F6635 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FB5A7F535CD510BF6BB509CF /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0BBCF1A941467A3E888D9C96 /* GameModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModel.swift; sourceTree = "<group>"; };
+		4FE47CBA1F0F7A2D1B409090 /* NeonSnakeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeonSnakeApp.swift; sourceTree = "<group>"; };
+		A140079C7F6862D677B0FBCC /* NeonSnake.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NeonSnake.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1765E8AA1D24DD01CD46769 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		D1D3148970FC14DA004F6041 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FB5A7F535CD510BF6BB509CF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5D624BCC930A0B8FC9AECB35 = {
+			isa = PBXGroup;
+			children = (
+				8DB250447237D6700E456897 /* NeonSnake */,
+				C8DC65003C6CD71914DA7B48 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8DB250447237D6700E456897 /* NeonSnake */ = {
+			isa = PBXGroup;
+			children = (
+				FB5A7F535CD510BF6BB509CF /* Assets.xcassets */,
+				D1765E8AA1D24DD01CD46769 /* AudioManager.swift */,
+				D1D3148970FC14DA004F6041 /* ContentView.swift */,
+				0BBCF1A941467A3E888D9C96 /* GameModel.swift */,
+				4FE47CBA1F0F7A2D1B409090 /* NeonSnakeApp.swift */,
+			);
+			path = NeonSnake;
+			sourceTree = "<group>";
+		};
+		C8DC65003C6CD71914DA7B48 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A140079C7F6862D677B0FBCC /* NeonSnake.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D28868F582A72460366B2039 /* NeonSnake */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AB6CA856B4547939E832E184 /* Build configuration list for PBXNativeTarget "NeonSnake" */;
+			buildPhases = (
+				E1FFE1C8C43C245401A31324 /* Sources */,
+				74B2C6F3C9BFED0B45D13DD8 /* Resources */,
+				9D20AF68ACEEEC8C827A7368 /* Build standard macOS app icon */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NeonSnake;
+			packageProductDependencies = (
+			);
+			productName = NeonSnake;
+			productReference = A140079C7F6862D677B0FBCC /* NeonSnake.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DD1DF949D1933403BAAAEC7A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D28868F582A72460366B2039 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3A4666B19861B9CB48832D64 /* Build configuration list for PBXProject "NeonSnake" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5D624BCC930A0B8FC9AECB35;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 54;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D28868F582A72460366B2039 /* NeonSnake */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		74B2C6F3C9BFED0B45D13DD8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA7FC945FDB2D6FA7A3F6635 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		9D20AF68ACEEEC8C827A7368 /* Build standard macOS app icon */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build standard macOS app icon";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nICON_SOURCE=\"$SRCROOT/NeonSnake/Assets.xcassets/AppIcon.appiconset\"\nICONSET=\"$TARGET_TEMP_DIR/AppIcon.iconset\"\nICON_OUT=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/AppIcon.icns\"\nrm -rf \"$ICONSET\"\nmkdir -p \"$ICONSET\"\ncp \"$ICON_SOURCE/AppIcon-16.png\" \"$ICONSET/icon_16x16.png\"\ncp \"$ICON_SOURCE/AppIcon-16@2x.png\" \"$ICONSET/icon_16x16@2x.png\"\ncp \"$ICON_SOURCE/AppIcon-32.png\" \"$ICONSET/icon_32x32.png\"\ncp \"$ICON_SOURCE/AppIcon-32@2x.png\" \"$ICONSET/icon_32x32@2x.png\"\ncp \"$ICON_SOURCE/AppIcon-128.png\" \"$ICONSET/icon_128x128.png\"\ncp \"$ICON_SOURCE/AppIcon-128@2x.png\" \"$ICONSET/icon_128x128@2x.png\"\ncp \"$ICON_SOURCE/AppIcon-256.png\" \"$ICONSET/icon_256x256.png\"\ncp \"$ICON_SOURCE/AppIcon-256@2x.png\" \"$ICONSET/icon_256x256@2x.png\"\ncp \"$ICON_SOURCE/AppIcon-512.png\" \"$ICONSET/icon_512x512.png\"\ncp \"$ICON_SOURCE/AppIcon-512@2x.png\" \"$ICONSET/icon_512x512@2x.png\"\niconutil -c icns \"$ICONSET\" -o \"$ICON_OUT\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E1FFE1C8C43C245401A31324 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CCE87E8858A03F202A460EB4 /* AudioManager.swift in Sources */,
+				1306E833273E200A1B065F05 /* ContentView.swift in Sources */,
+				0515215AF279B4C9EFA15F5C /* GameModel.swift in Sources */,
+				C02A6AA2CEBC7285D64AE7E3 /* NeonSnakeApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0908673E8222F6F053D3CA84 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Neon Snake";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Neon Snake";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shallwez.NeonSnake86;
+				PRODUCT_NAME = "Neon Snake";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		457E0307EF81A18C9E40DA87 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Neon Snake";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Neon Snake";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shallwez.NeonSnake86;
+				PRODUCT_NAME = "Neon Snake";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		8897D163112D6D113A9C1A71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		FF335A1F094573806BFF517A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A4666B19861B9CB48832D64 /* Build configuration list for PBXProject "NeonSnake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF335A1F094573806BFF517A /* Debug */,
+				8897D163112D6D113A9C1A71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AB6CA856B4547939E832E184 /* Build configuration list for PBXNativeTarget "NeonSnake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				457E0307EF81A18C9E40DA87 /* Debug */,
+				0908673E8222F6F053D3CA84 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DD1DF949D1933403BAAAEC7A /* Project object */;
+}
