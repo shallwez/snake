@@ -168,7 +168,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.shallwez.NeonSnake86;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shallwez.NeonSnake;
 				PRODUCT_NAME = "Neon Snake";
 				SDKROOT = macosx;
 			};
@@ -188,7 +188,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.shallwez.NeonSnake86;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shallwez.NeonSnake;
 				PRODUCT_NAME = "Neon Snake";
 				SDKROOT = macosx;
 			};

@@ -15,7 +15,7 @@ targets:
       - NeonSnake
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.shallwez.NeonSnake86
+        PRODUCT_BUNDLE_IDENTIFIER: com.shallwez.NeonSnake
         PRODUCT_NAME: Neon Snake
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Neon Snake
